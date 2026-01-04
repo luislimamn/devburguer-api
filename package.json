@@ -1,0 +1,21 @@
+{
+  "name": "devburguer-api",
+  "version": "1.0.0",
+  "description": "Template Servidor Node",
+  "main": "src/server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [],
+  "author": "Luis Lima",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.3.11"
+  }
+}
